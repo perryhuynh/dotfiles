@@ -1,0 +1,5 @@
+set -gx VISUAL zeditor --new --wait
+set -gx EDITOR zeditor --new --wait
+set -gx KUBE_EDITOR zeditor --new --wait
+
+set -gx MISE_GITHUB_TOKEN $(gh config get oauth_token -h github.com)

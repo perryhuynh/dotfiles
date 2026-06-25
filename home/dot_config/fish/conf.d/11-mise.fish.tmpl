@@ -1,0 +1,9 @@
+if type -q mise
+  if test "$ZED_TERM" = true
+    command mise activate fish --shims | source
+  else if status is-interactive
+    command mise activate fish | source
+  else
+    command mise activate fish --shims | source
+  end
+end

@@ -1,0 +1,9 @@
+views:
+  source.toolkit.fluxcd.io/v1/ocirepositories:
+    sortColumn: SOURCEVERIFIED:asc
+    columns:
+      - NAME
+      - READY
+      - SOURCEVERIFIED:.status.conditions[?(@.type=="SourceVerified")].status
+      - STATUS
+      - AGE
