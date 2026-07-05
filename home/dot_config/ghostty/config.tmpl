@@ -54,7 +54,11 @@ font-family = Monaspace Argon NF
 font-family-bold = Monaspace Argon NF Bold
 font-family-italic = Monaspace Argon NF Italic
 font-family-bold-italic = Monaspace Argon NF Bold Italic
+{{ if (eq .chezmoi.os "darwin") }}
+font-size = 16
+{{ else }}
 font-size = 12
+{{ end }}
 font-thicken = true
 
 window-padding-balance = false
@@ -68,8 +72,13 @@ clipboard-trim-trailing-spaces = true
 shell-integration = detect
 
 # Window settings
+{{ if (eq .chezmoi.os "darwin") }}
+window-height = 30
+window-width = 110
+{{ else }}
 window-height = 35
 window-width = 130
+{{ end }}
 
 # Cursor settings
 cursor-style = block
